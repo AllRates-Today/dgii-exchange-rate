@@ -32,12 +32,12 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Dirección General de Impuestos Internos (DGII) — 2 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Dirección General de Impuestos Internos (DGII) — 2 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | DOP | buy | 64.7678 |
-| USD | DOP | buy | 60.5873 |
+| EUR | DOP | buy | 64.8987 |
+| USD | DOP | buy | 60.778 |
 
 </details>
 
