@@ -32,12 +32,12 @@ The image is rendered live, so it follows the tax authority's publications on np
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Dirección General de Impuestos Internos (DGII) — 2 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Dirección General de Impuestos Internos (DGII) — 2 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | DOP | buy | 65.3736 |
-| USD | DOP | buy | 61.3146 |
+| EUR | DOP | buy | 65.121 |
+| USD | DOP | buy | 61.4523 |
 
 </details>
 
